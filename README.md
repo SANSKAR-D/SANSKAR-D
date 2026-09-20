@@ -110,14 +110,13 @@ Chat with any YouTube video's content.
 ## Competitive programming
 
 <div align="center">
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-Specialist-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Sanskar__G)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Knight%20%7C%20700%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sanskarguptadsa/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-2%E2%98%85%20%7C%201500%2B-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/sanskar_d)
-
+<a href="https://codeforces.com/profile/Sanskar__G"><img src="./assets/cf-badge.svg" alt="Codeforces: Specialist" width="230"></a>
+<a href="https://leetcode.com/u/sanskarguptadsa/"><img src="./assets/lc-badge.svg" alt="LeetCode: Knight, 700+ solved" width="230"></a>
+<a href="https://www.codechef.com/users/sanskar_d"><img src="./assets/cc-badge.svg" alt="CodeChef: 2 star, 1500+ rating" width="230"></a>
+ 
 </div>
 
-Weekly contests and upsolving. I maintain my own C++ contest template rather than copying one — DSU, sparse tables, policy-based sets, modular exponentiation, factorial/nCr precompute.
+Weekly contests and upsolving. I maintain my own C++ contest template rather than copying one -> DSU, sparse tables, policy-based sets, modular exponentiation, factorial/nCr precompute.
 
 <br/>
 
@@ -146,20 +145,7 @@ Weekly contests and upsolving. I maintain my own C++ contest template rather tha
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<img src="./assets/tech-stack.svg" alt="tech" width="100%">
 
 </div>
 
