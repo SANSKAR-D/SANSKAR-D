@@ -12,7 +12,7 @@
 
 ## About
 
-I am a **B.Tech Computer Science and Engineering** student at **MNNIT Allahabad** (Batch of 2029) with a passion for generative AI, and competitive programming. My core interests lie in building end-to-end systems, agentic AI pipelines, and real-time backends.
+I am a **B.Tech Computer Science and Engineering** student at **MNNIT Allahabad** (Batch of 2029) with a passion for generative AI, deep learning, and competitive programming. My core interests lie in building end-to-end systems, agentic AI pipelines, and computer vision.
 
 I write C++ for contests and Python/JS for systems I want to understand under the hood. I'd rather know *why* a technique works than just that it does which is how a tree-search assignment turned into a custom Go engine, and how building a "chat with a YouTube video" tool became a deep dive into why naive transcript chunking throws away meaning.
 
@@ -31,17 +31,35 @@ I write C++ for contests and Python/JS for systems I want to understand under th
 
 <br/>
 
-## What I'm building
+## Things I've Built !!
 
-### Verora - Personal AI Assistant &nbsp;·&nbsp; *in progress*
+### Verora - Personal AI Assistant
 
-Agentic personal AI assistant built in Python
+Voice-activated personal AI assistant with a holographic overlay UI, running locally via Ollama.
 
-- Core agent module orchestrates logic, with pluggable tools for extended capabilities
-- watchers run in the background for context-aware, event-triggered actions
-- state_store maintains persistent memory/state across sessions
+- **Holographic UI:** Beautiful PyQt6 orb UI with glassmorphic dialogs and a seamless interruption mechanism
+- **Local Execution:** Fully local wake-word detection (`openwakeword`) and LLM intelligence (`qwen3.5-verora` via Ollama)
+- **Web Automation:** Dynamic browser automation via PinchTab, LLM-powered web scraping, and live internet search
+- **OS Integration:** Deep OS capabilities featuring computer vision screen awareness and terminal control
+- **Persistent Memory:** 7-Layer memory architecture and real-time background watchers for context-aware state across sessions
 
 [**Repository →**](https://github.com/SANSKAR-D/verora-personal-ai-assistant)
+
+<br/>
+
+---
+
+### HandLang — Code with your Hands!
+
+A fully functional, esoteric visual programming language that you write entirely by waving your hands in front of your webcam.
+
+- **Gesture-Based Coding:** Maps physical hand shapes to programming constructs in real-time using Google's MediaPipe Gesture AI
+- **Custom Compiler Stack:** Features a complete Lexer, Parser, Semantic Analyzer, and Interpreter built from scratch to build an Abstract Syntax Tree (AST)
+- **Visual Output:** Executes the compiled AST to draw beautiful geometric art on a live Turtle canvas
+- **Real-Time HUD:** Beautiful multi-line live view on your webcam feed showing token counts, AST output, and clear error messages
+- **Robust AI Vision:** Combines Deep Learning CNNs with custom coordinate heuristics to ensure collision-free recognition across 16 unique left/right hand inputs
+
+[**Repository →**](https://github.com/SANSKAR-D/HandLang)
 
 <br/>
 

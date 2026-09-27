@@ -61,17 +61,17 @@
   <!-- cycling subtitle -->
   <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#8b949e">
     <text x="48" y="122" opacity="0">
-      C++ · competitive programming · Codeforces
+      C++ · Competitive Programming · Codeforces
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.29;0.33;1"
                dur="10.5s" begin="0.9s" repeatCount="indefinite"/>
     </text>
     <text x="48" y="122" opacity="0">
-      LLM pipelines · RAG · agent graphs
+      LLM pipelines · RAG · Agentic AI
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.29;0.33;1"
                dur="10.5s" begin="4.4s" repeatCount="indefinite"/>
     </text>
     <text x="48" y="122" opacity="0">
-      real-time backends · Docker · Postgres
+      Computer Vision · Docker · Deep Learning
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.29;0.33;1"
                dur="10.5s" begin="7.9s" repeatCount="indefinite"/>
     </text>
