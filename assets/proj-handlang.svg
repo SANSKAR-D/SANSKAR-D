@@ -1,26 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 128" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 222" width="100%">
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .scan { animation: scanY 2.5s ease-in-out infinite; }
-    @keyframes scanY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(42px); } }
+    .scan { animation: scanY 2.5s ease-in-out infinite; } @keyframes scanY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(42px); } }
   </style>
-  <rect x="1" y="1" width="413" height="126" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
-  <rect x="18" y="20" width="88" height="88" rx="10" fill="#0d1117" stroke="#21262d"/>
-  <g fill="#38bdf8">
-    <rect x="44" y="34" width="8" height="24"/>
-    <rect x="56" y="30" width="8" height="28"/>
-    <rect x="68" y="34" width="8" height="24"/>
-    <rect x="80" y="42" width="8" height="20"/>
-    <rect x="34" y="54" width="10" height="16"/>
-    <rect x="44" y="58" width="44" height="26"/>
-    <rect x="50" y="84" width="32" height="8"/>
+
+  <rect x="1" y="1" width="848" height="220" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Left Pixel Art Tile + Language -->
+  <rect x="24" y="24" width="92" height="92" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
+  <g transform="translate(8, 6)">
+    <g fill="#38bdf8">
+      <rect x="44" y="34" width="8" height="24"/>
+      <rect x="56" y="30" width="8" height="28"/>
+      <rect x="68" y="34" width="8" height="24"/>
+      <rect x="80" y="42" width="8" height="20"/>
+      <rect x="34" y="54" width="10" height="16"/>
+      <rect x="44" y="58" width="44" height="26"/>
+      <rect x="50" y="84" width="32" height="8"/>
+    </g>
+    <rect class="scan" x="28" y="34" width="68" height="3" fill="#3fb950" opacity="0.85"/>
   </g>
-  <rect class="scan" x="28" y="34" width="68" height="3" fill="#3fb950" opacity="0.85"/>
-  <text x="124" y="42" class="sans" font-size="16" font-weight="700" fill="#f0f6fc">HandLang</text>
-  <text x="124" y="64" class="sans" font-size="12.5" fill="#8b949e">Gesture-based esoteric language with</text>
-  <text x="124" y="81" class="sans" font-size="12.5" fill="#8b949e">custom AST compiler &amp; MediaPipe CV.</text>
-  <text x="124" y="106" class="mono" font-size="11.5" fill="#3fb950">★ Compiler + CV</text>
-  <circle cx="326" cy="102" r="5" fill="#3572A5"/>
-  <text x="337" y="106" class="sans" font-size="12" fill="#8b949e">Python</text>
+  <circle cx="34" cy="134" r="5" fill="#3572A5"/>
+  <text x="45" y="138" class="sans" font-size="12" fill="#8b949e">Python</text>
+
+  <!-- Title + Tagline + Repo Pill -->
+  <text x="140" y="38" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">HandLang — Code with your Hands!</text>
+  <rect x="706" y="20" width="120" height="24" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="766" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#38bdf8">REPO →</text>
+
+  <text x="140" y="58" class="sans" font-size="13" fill="#8b949e">Esoteric visual programming language written entirely by waving your hands in front of your webcam.</text>
+
+  <!-- Full Technical Bullets -->
+  <text x="140" y="84" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Gesture-Based Coding:</tspan> Maps physical hand shapes to constructs in real-time via MediaPipe Gesture AI</text>
+  <text x="140" y="108" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Custom Compiler Stack:</tspan> Complete Lexer, Parser, Semantic Analyzer &amp; Interpreter building an AST from scratch</text>
+  <text x="140" y="132" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Visual Output:</tspan> Executes the compiled AST to draw geometric art on a live Turtle canvas</text>
+  <text x="140" y="156" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Real-Time HUD:</tspan> Multi-line live webcam feed showing token counts, AST output, and clear error messages</text>
+  <text x="140" y="180" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Robust AI Vision:</tspan> Combines Deep Learning CNNs with coordinate heuristics across 16 left/right hand inputs</text>
 </svg>

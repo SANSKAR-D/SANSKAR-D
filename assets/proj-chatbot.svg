@@ -1,26 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 128" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 222" width="100%">
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .blinkEye { animation: eyeBlink 3s steps(2, start) infinite; }
-    @keyframes eyeBlink { 0%, 90%, 100% { opacity: 1; } 95% { opacity: 0.1; } }
+    .blinkEye { animation: eyeBlink 3s steps(2, start) infinite; } @keyframes eyeBlink { 0%, 90%, 100% { opacity: 1; } 95% { opacity: 0.1; } }
   </style>
-  <rect x="1" y="1" width="413" height="126" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
-  <rect x="18" y="20" width="88" height="88" rx="10" fill="#0d1117" stroke="#21262d"/>
-  <g fill="#60a5fa">
-    <rect x="42" y="34" width="8" height="8"/><rect x="74" y="34" width="8" height="8"/>
-    <rect x="34" y="42" width="56" height="32"/>
-    <rect x="26" y="50" width="8" height="20"/><rect x="90" y="50" width="8" height="20"/>
-    <rect x="38" y="74" width="12" height="12"/><rect x="74" y="74" width="12" height="12"/>
+
+  <rect x="1" y="1" width="848" height="220" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Left Pixel Art Tile + Language -->
+  <rect x="24" y="24" width="92" height="92" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
+  <g transform="translate(8, 6)">
+    <g fill="#60a5fa">
+      <rect x="42" y="34" width="8" height="8"/><rect x="74" y="34" width="8" height="8"/>
+      <rect x="34" y="42" width="56" height="32"/>
+      <rect x="26" y="50" width="8" height="20"/><rect x="90" y="50" width="8" height="20"/>
+      <rect x="38" y="74" width="12" height="12"/><rect x="74" y="74" width="12" height="12"/>
+    </g>
+    <g class="blinkEye" fill="#0d1117">
+      <rect x="44" y="52" width="10" height="10"/>
+      <rect x="70" y="52" width="10" height="10"/>
+    </g>
   </g>
-  <g class="blinkEye" fill="#0d1117">
-    <rect x="44" y="52" width="10" height="10"/>
-    <rect x="70" y="52" width="10" height="10"/>
-  </g>
-  <text x="124" y="42" class="sans" font-size="16" font-weight="700" fill="#f0f6fc">chatbot-agent</text>
-  <text x="124" y="64" class="sans" font-size="12.5" fill="#8b949e">Multi-agent RAG &amp; blog generator with</text>
-  <text x="124" y="81" class="sans" font-size="12.5" fill="#8b949e">LangGraph, FastAPI, FAISS + BM25.</text>
-  <text x="124" y="106" class="mono" font-size="11.5" fill="#3fb950">★ Multi-Agent</text>
-  <circle cx="326" cy="102" r="5" fill="#3572A5"/>
-  <text x="337" y="106" class="sans" font-size="12" fill="#8b949e">Python</text>
+  <circle cx="34" cy="134" r="5" fill="#3572A5"/>
+  <text x="45" y="138" class="sans" font-size="12" fill="#8b949e">Python</text>
+
+  <!-- Title + Tagline + Repo Pill -->
+  <text x="140" y="38" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">Agentic AI ChatBot &amp; Blog Generator</text>
+  <rect x="706" y="20" width="120" height="24" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="766" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#60a5fa">REPO →</text>
+
+  <text x="140" y="58" class="sans" font-size="13" fill="#8b949e">Full-stack, multi-agent AI application built with FastAPI, LangGraph, React, and PostgreSQL.</text>
+
+  <!-- Full Technical Bullets -->
+  <text x="140" y="84" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Hybrid RAG:</tspan> Combines FAISS (dense) and BM25 (sparse) search via Reciprocal Rank Fusion</text>
+  <text x="140" y="108" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Multi-Agent Pipeline:</tspan> Map-reduce / fan-out-fan-in blog generation with parallel agents &amp; Tavily research</text>
+  <text x="140" y="132" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Inline Media:</tspan> Automated inline image generation using Cloudflare Workers AI</text>
+  <text x="140" y="156" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Dual-Memory System:</tspan> Short-term (per-thread) and long-term (cross-thread) via LangGraph + PostgreSQL</text>
+  <text x="140" y="180" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan><tspan fill="#f0f6fc" font-weight="600">Guardrails Layer:</tspan> Prompt-injection/NSFW filtering, hallucination checks, and self-correction loops</text>
 </svg>

@@ -5,7 +5,7 @@
 <br/>
 
 <p align="left">
-  The window overlooks Prayagraj, India. The monitor scrolls my latest builds; the shelf holds a book for each language I write.
+  The window overlooks Prayagraj, India. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 </p>
 
 <p align="left">
@@ -33,28 +33,31 @@
 
 ### `> PROJECTS`
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/SANSKAR-D/verora-personal-ai-assistant">
-    <img src="./assets/proj-verora.svg" alt="Verora Personal AI Assistant" width="49%" />
+    <img src="./assets/proj-verora.svg" alt="Verora - Personal AI Assistant" width="100%" />
   </a>
+  <br/><br/>
   <a href="https://github.com/SANSKAR-D/HandLang">
-    <img src="./assets/proj-handlang.svg" alt="HandLang" width="49%" />
+    <img src="./assets/proj-handlang.svg" alt="HandLang — Code with your Hands!" width="100%" />
   </a>
-  <br/>
+  <br/><br/>
   <a href="https://github.com/SANSKAR-D/chatbot-agent">
-    <img src="./assets/proj-chatbot.svg" alt="Agentic AI ChatBot" width="49%" />
+    <img src="./assets/proj-chatbot.svg" alt="Agentic AI ChatBot & Blog Generator" width="100%" />
   </a>
+  <br/><br/>
   <a href="https://github.com/Neural-Minds-Mnnit/Mandala-Vyuha-E03">
-    <img src="./assets/proj-alphago.svg" alt="AlphaGo-Lite" width="49%" />
+    <img src="./assets/proj-alphago.svg" alt="AlphaGo-Lite — Go engine from scratch" width="100%" />
   </a>
-  <br/>
+  <br/><br/>
   <a href="https://github.com/SANSKAR-D/Web-Dev-Projects/tree/main/KnightCode">
-    <img src="./assets/proj-knightcode.svg" alt="KnightCode" width="49%" />
+    <img src="./assets/proj-knightcode.svg" alt="KnightCode — real-time 1v1 coding platform" width="100%" />
   </a>
+  <br/><br/>
   <a href="https://github.com/SANSKAR-D/youtube-rag-assistant">
-    <img src="./assets/proj-youtube-rag.svg" alt="YouTube RAG Assistant" width="49%" />
+    <img src="./assets/proj-youtube-rag.svg" alt="YouTube RAG Assistant" width="100%" />
   </a>
-</p>
+</div>
 
 <br/>
 

@@ -295,12 +295,10 @@ def render_activity_card(calendar: dict) -> str:
   <rect x="1" y="1" width="848" height="210" rx="16" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
   <text x="32" y="38" class="mono" font-size="13" font-weight="700" fill="#3fb950" letter-spacing="1.5">&gt; ACTIVITY</text>
 
-  <!-- Live 24-Week GitHub Heatmap -->
   <g transform="translate(32, 56)">
     {grid_markup}
   </g>
 
-  <!-- Live Streaks & Yearly Contributions -->
   <g transform="translate(500, 62)">
     <text x="0" y="12" class="mono" font-size="11" fill="#8b949e" letter-spacing="1">CURRENT STREAK</text>
     <text x="0" y="34" class="sans" font-size="18" font-weight="700" fill="#f0f6fc">{current_streak} days</text>
@@ -312,7 +310,6 @@ def render_activity_card(calendar: dict) -> str:
     <text x="0" y="138" class="sans" font-size="18" font-weight="700" fill="#3fb950">{total}</text>
   </g>
 
-  <!-- Competitive Programming Column -->
   <g transform="translate(675, 62)">
     <text x="0" y="12" class="mono" font-size="11" fill="#8b949e" letter-spacing="1">CODEFORCES</text>
     <text x="0" y="34" class="sans" font-size="16" font-weight="700" fill="#03a89e">Specialist</text>
