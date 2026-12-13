@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 128" width="100%">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .shine { animation: shine 2.2s ease-in-out infinite; }
+    @keyframes shine { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+  </style>
+  <rect x="1" y="1" width="413" height="126" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="18" y="20" width="88" height="88" rx="10" fill="#0d1117" stroke="#21262d"/>
+  <g fill="#eab308">
+    <rect x="44" y="32" width="36" height="10"/>
+    <rect x="34" y="42" width="56" height="30"/>
+    <rect x="26" y="54" width="8" height="18"/><rect x="90" y="54" width="8" height="18"/>
+    <rect x="38" y="72" width="12" height="16"/><rect x="74" y="72" width="12" height="16"/>
+  </g>
+  <g class="shine" fill="#0d1117">
+    <rect x="44" y="50" width="10" height="8"/>
+    <rect x="70" y="50" width="10" height="8"/>
+    <rect x="52" y="62" width="20" height="5"/>
+  </g>
+  <text x="124" y="42" class="sans" font-size="16" font-weight="700" fill="#f0f6fc">youtube-rag-assistant</text>
+  <text x="124" y="64" class="sans" font-size="12.5" fill="#8b949e">Chat with any YouTube video via Chroma,</text>
+  <text x="124" y="81" class="sans" font-size="12.5" fill="#8b949e">FastAPI, Ollama &amp; glassmorphic React UI.</text>
+  <text x="124" y="106" class="mono" font-size="11.5" fill="#facc15">★ RAG Pipeline</text>
+  <circle cx="310" cy="102" r="5" fill="#f1e05a"/>
+  <text x="321" y="106" class="sans" font-size="12" fill="#8b949e">JavaScript</text>
+</svg>

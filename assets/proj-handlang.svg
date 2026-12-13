@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 128" width="100%">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .scan { animation: scanY 2.5s ease-in-out infinite; }
+    @keyframes scanY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(42px); } }
+  </style>
+  <rect x="1" y="1" width="413" height="126" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="18" y="20" width="88" height="88" rx="10" fill="#0d1117" stroke="#21262d"/>
+  <g fill="#38bdf8">
+    <rect x="44" y="34" width="8" height="24"/>
+    <rect x="56" y="30" width="8" height="28"/>
+    <rect x="68" y="34" width="8" height="24"/>
+    <rect x="80" y="42" width="8" height="20"/>
+    <rect x="34" y="54" width="10" height="16"/>
+    <rect x="44" y="58" width="44" height="26"/>
+    <rect x="50" y="84" width="32" height="8"/>
+  </g>
+  <rect class="scan" x="28" y="34" width="68" height="3" fill="#3fb950" opacity="0.85"/>
+  <text x="124" y="42" class="sans" font-size="16" font-weight="700" fill="#f0f6fc">HandLang</text>
+  <text x="124" y="64" class="sans" font-size="12.5" fill="#8b949e">Gesture-based esoteric language with</text>
+  <text x="124" y="81" class="sans" font-size="12.5" fill="#8b949e">custom AST compiler &amp; MediaPipe CV.</text>
+  <text x="124" y="106" class="mono" font-size="11.5" fill="#3fb950">★ Compiler + CV</text>
+  <circle cx="326" cy="102" r="5" fill="#3572A5"/>
+  <text x="337" y="106" class="sans" font-size="12" fill="#8b949e">Python</text>
+</svg>
