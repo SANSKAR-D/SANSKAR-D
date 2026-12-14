@@ -21,18 +21,18 @@
     <rect x="64" y="48" width="12" height="12" fill="#a855f7"/>
     <rect class="stone" x="46" y="66" width="12" height="12" fill="#3fb950"/>
   </g>
-  <circle cx="34" cy="134" r="5" fill="#f34b7d"/>
-  <text x="45" y="138" class="sans" font-size="12" fill="#8b949e">C++</text>
+  <circle cx="34" cy="134" r="5" fill="#3572A5"/>
+  <text x="45" y="138" class="sans" font-size="12" fill="#8b949e">Python</text>
 
   <!-- Title + Tagline + Repo Pill -->
-  <text x="140" y="38" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">AlphaGo-Lite — Go Engine from Scratch</text>
+  <text x="140" y="38" class="sans" font-size="17" font-weight="700" fill="#f0f6fc">AlphaGo-Lite - Go Engine from Scratch</text>
   <rect x="706" y="20" width="120" height="24" rx="6" fill="#0d1117" stroke="#30363d"/>
   <text x="766" y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#facc15">AWARD →</text>
 
   <text x="140" y="58" class="sans" font-size="13" fill="#8b949e">Monte Carlo Tree Search engine for Go. Won Best First Year Team at Turing&#x27;s Playground, MNNIT.</text>
 
   <!-- Full Technical Bullets -->
-  <text x="140" y="84" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>PUCT selection rather than plain UCT — the prior term makes search tractable on a wide board</text>
+  <text x="140" y="84" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>PUCT selection rather than plain UCT, the prior term makes search tractable on a wide board</text>
   <text x="140" y="108" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>Heuristic policy network stand-in for move priors, plus a value proxy for leaf evaluation</text>
   <text x="140" y="132" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>Written to understand how AlphaGo&#x27;s search actually works, not to wrap an existing engine</text>
 </svg>
