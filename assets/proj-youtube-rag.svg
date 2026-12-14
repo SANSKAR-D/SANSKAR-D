@@ -34,6 +34,6 @@
 
   <!-- Full Technical Bullets -->
   <text x="140" y="84" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>FastAPI + LangChain backend, Chroma vector DB, and local inference via Ollama</text>
-  <text x="140" y="108" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>Automatic language handling — retrieves transcripts &amp; answers in English from any source language</text>
+  <text x="140" y="108" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>Automatic language handling retrieves transcripts &amp; answers in English from any source language</text>
   <text x="140" y="132" class="sans" font-size="12.5" fill="#c9d1d9"><tspan fill="#3fb950" font-weight="700">▸ </tspan>React + Vite frontend with a glassmorphic UI</text>
 </svg>
