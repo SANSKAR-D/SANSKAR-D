@@ -22,7 +22,7 @@
   <rect x="32" y="152" width="786" height="36" rx="8" fill="#0d1117" stroke="#21262d"/>
   <text x="48" y="175" class="mono" font-size="13" font-weight="700" fill="#3fb950">BEST 1ST</text>
   <text x="122" y="175" class="sans" font-size="14" font-weight="600" fill="#f0f6fc">Turing's Playground, MNNIT</text>
-  <text x="430" y="175" class="sans" font-size="13" fill="#8b949e">Best First Year Team — AlphaGo-Lite (PUCT/MCTS Go engine)</text>
+  <text x="430" y="175" class="sans" font-size="13" fill="#8b949e">Best First Year Team - AlphaGo Lite (PUCT/MCTS Go engine)</text>
 
   <rect x="32" y="196" width="786" height="36" rx="8" fill="#0d1117" stroke="#21262d"/>
   <text x="48" y="219" class="mono" font-size="13" font-weight="700" fill="#f97316">3RD x2</text>
