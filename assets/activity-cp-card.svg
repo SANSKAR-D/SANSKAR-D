@@ -174,6 +174,7 @@
     <rect x="396" y="108" width="14" height="14" rx="3" fill="#21262d"/>
     <rect x="414" y="0" width="14" height="14" rx="3" fill="#006d32"/>
     <rect x="414" y="18" width="14" height="14" rx="3" fill="#006d32"/>
+    <rect x="414" y="36" width="14" height="14" rx="3" fill="#21262d"/>
   </g>
 
   <g transform="translate(500, 62)">
@@ -184,7 +185,7 @@
     <text x="0" y="86" class="sans" font-size="18" font-weight="700" fill="#f0f6fc">7 days</text>
 
     <text x="0" y="116" class="mono" font-size="11" fill="#8b949e" letter-spacing="1">THIS YEAR</text>
-    <text x="0" y="138" class="sans" font-size="18" font-weight="700" fill="#3fb950">457</text>
+    <text x="0" y="138" class="sans" font-size="18" font-weight="700" fill="#3fb950">458</text>
   </g>
 
   <g transform="translate(675, 62)">
