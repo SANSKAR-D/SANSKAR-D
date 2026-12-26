@@ -178,6 +178,7 @@
     <rect x="414" y="54" width="14" height="14" rx="3" fill="#0e4429"/>
     <rect x="414" y="72" width="14" height="14" rx="3" fill="#21262d"/>
     <rect x="414" y="90" width="14" height="14" rx="3" fill="#0e4429"/>
+    <rect x="414" y="108" width="14" height="14" rx="3" fill="#21262d"/>
   </g>
 
   <g transform="translate(500, 62)">
